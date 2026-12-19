@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "transcriptfetch": {
+      "type": "streamable-http",
+      "url": "https://transcriptfetch.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TRANSCRIPTFETCH_API_KEY}",
+        "User-Agent": "transcriptfetch-hermes-plugin/1.0.0"
+      }
+    }
+  }
+}

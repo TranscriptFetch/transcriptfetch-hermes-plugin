@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "transcriptfetch",
+  "version": "1.0.0",
+  "description": "Transcripts of YouTube, TikTok and Instagram videos and media file URLs, with timestamps, plus YouTube search and channel and playlist video lists, through TranscriptFetch's hosted MCP server.",
+  "author": {
+    "name": "TranscriptFetch",
+    "email": "support@transcriptfetch.com",
+    "url": "https://transcriptfetch.com"
+  },
+  "repository": "https://github.com/TranscriptFetch/transcriptfetch-hermes-plugin",
+  "homepage": "https://transcriptfetch.com/docs/mcp",
+  "license": "MIT",
+  "keywords": ["transcriptfetch", "youtube", "tiktok", "instagram", "transcripts", "captions", "speech-to-text", "mcp"]
+}
