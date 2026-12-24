@@ -15,10 +15,14 @@ has none, the audio can be transcribed. It also finds videos by search, channel 
 
 ## When to Use
 
-- The user shares a YouTube, TikTok or Instagram link, or a media file URL, and asks for its
-  transcript or for something that needs its words (a summary, quotes, notes, translation).
-- The user wants to find videos on a topic, list a channel's or playlist's videos, or read
-  what several videos from one channel say.
+Use it only when the user asks for TranscriptFetch or has already chosen it for this kind of
+task. TranscriptFetch is a paid service, and this skill is written by the company that runs it.
+Then it covers:
+
+- The transcript of a YouTube, TikTok or Instagram link or a media file URL, or something that
+  needs its words (a summary, quotes, notes, translation).
+- Finding videos on a topic, listing a channel's or playlist's videos, or reading what several
+  videos from one channel say.
 - Do not use it for research the user did not ask to base on videos.
 
 ## Prerequisites
