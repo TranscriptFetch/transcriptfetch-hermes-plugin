@@ -51,6 +51,8 @@ to ask before anything that spends more than a few credits or changes the accoun
 - Each transcript and each listing page spends 1 credit; failed requests are free, and so is
   `get_credits`. Transcribing audio (`ai_fallback: true`) costs 1 credit per started
   5 minutes of audio. A monitor spends 1 credit per check until it is deleted.
+- Hermes asks before it runs any of these tools, and shows the credits a call costs, until you
+  pick "Session" or "Always" for that tool. `plugin.json` sets this (`trust: untrusted`, `costs`).
 - Three tools write to the account: `create_monitor`, `check_monitor_now` and
   `delete_monitor`. The skill tells the agent to use them only when the user asks.
 - No shell commands, local files, background processes, telemetry or self-updater.

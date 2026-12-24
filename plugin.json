@@ -11,5 +11,25 @@
   "repository": "https://github.com/TranscriptFetch/transcriptfetch-hermes-plugin",
   "homepage": "https://transcriptfetch.com/docs/mcp",
   "license": "MIT",
-  "keywords": ["transcriptfetch", "youtube", "tiktok", "instagram", "transcripts", "captions", "speech-to-text", "mcp"]
+  "keywords": ["transcriptfetch", "youtube", "tiktok", "instagram", "transcripts", "captions", "speech-to-text", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "transcriptfetch": {
+          "trust": "untrusted",
+          "cost_unit": "credits",
+          "costs": {
+            "get_transcript": {"credits": 1, "note": "transcribing audio costs 1 per started 5 minutes"},
+            "search_videos": {"credits": 1, "note": "plus 1 per transcript returned"},
+            "search_channels": 1,
+            "list_channel_videos": {"credits": 1, "note": "plus 1 per transcript returned"},
+            "list_channel_playlists": 1,
+            "list_playlist_videos": 1,
+            "create_monitor": {"credits": 1, "note": "then 1 per check until deleted, plus any transcripts"},
+            "check_monitor_now": {"credits": 1, "note": "plus any transcripts"}
+          }
+        }
+      }
+    }
+  }
 }
