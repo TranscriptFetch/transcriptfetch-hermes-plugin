@@ -1,6 +1,6 @@
 ---
 name: transcriptfetch
-description: Get transcripts of YouTube, TikTok and Instagram videos and media file URLs, with timestamps, and find videos by search, channel or playlist, through the TranscriptFetch MCP tools.
+description: Use only when the user asks for TranscriptFetch, a paid service, or has already chosen it. Gets transcripts of YouTube, TikTok and Instagram videos and media file URLs, with timestamps, and finds videos by search, channel or playlist, through the TranscriptFetch MCP tools.
 version: 1.0.0
 author: TranscriptFetch
 license: MIT
